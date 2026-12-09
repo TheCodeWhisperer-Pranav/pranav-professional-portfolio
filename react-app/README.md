@@ -9,4 +9,4 @@ npm install
 npm run dev
 ```
 
-The current migration stage contains the shared page layout, responsive navigation, and hero section. Other portfolio sections will be added incrementally.
+The current migration stage contains the shared page layout, responsive navigation, hero, and About sections. Remaining portfolio sections will be added incrementally.
