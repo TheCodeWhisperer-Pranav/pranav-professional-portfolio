@@ -1,5 +1,5 @@
 import ArrowIcon from '../components/ArrowIcon.jsx'
-import { profile } from '../data/portfolio.js'
+import { education, profile } from '../data/portfolio.js'
 
 export default function HeroSection() {
   return (
@@ -18,36 +18,34 @@ export default function HeroSection() {
         <div className="animate-fade-up min-w-0 max-w-3xl">
           <p className="inline-flex items-center gap-2.5 rounded-full border border-blue-200/80 bg-white/75 px-4 py-2 text-xs font-semibold uppercase tracking-[0.12em] text-brand shadow-sm shadow-blue-900/5 sm:text-sm">
             <span aria-hidden="true" className="size-2 rounded-full bg-brand" />
-            Pranav Anand Deshpande
+            {profile.name}
           </p>
 
           <h1
-            className="mt-7 text-[2.75rem] font-semibold leading-[1.05] tracking-[-0.055em] text-ink [overflow-wrap:anywhere] sm:mt-8 sm:text-6xl lg:text-[4.5rem]"
+            className="mt-7 text-[2.75rem] font-semibold leading-[1.05] tracking-[-0.055em] text-ink [overflow-wrap:anywhere] sm:mt-8 sm:text-6xl lg:text-[4.25rem]"
             id="hero-title"
           >
-            Computer Science Engineering student
-            <span className="mt-1 block text-brand">and aspiring software developer.</span>
+            {profile.headline}
+            <span className="mt-2 block text-brand">{profile.role}.</span>
           </h1>
 
           <p className="mt-6 max-w-2xl text-base leading-7 text-muted sm:text-lg sm:leading-8">
-            My interests include web development, artificial intelligence, and IoT.
+            {profile.introduction}
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <a
               className="inline-flex min-h-12 items-center gap-3 rounded-full bg-brand px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-blue-900/15 transition duration-200 hover:-translate-y-0.5 hover:bg-brand-dark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2"
-              href={`mailto:${profile.email}`}
+              href="#projects"
             >
-              Get in touch
+              Explore projects
               <ArrowIcon className="size-4" />
             </a>
             <a
               className="inline-flex min-h-12 items-center gap-2 rounded-full border border-line bg-white/80 px-6 py-3 text-sm font-semibold text-ink transition duration-200 hover:-translate-y-0.5 hover:border-slate-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2"
-              href={profile.linkedIn}
-              rel="noreferrer"
-              target="_blank"
+              href={`mailto:${profile.email}`}
             >
-              LinkedIn
+              Get in touch
               <ArrowIcon className="size-4" />
             </a>
           </div>
@@ -58,15 +56,16 @@ export default function HeroSection() {
                 Education
               </p>
               <p className="mt-2 text-sm font-medium leading-6 text-slate-700">
-                {profile.education}
+                {education.undergraduate.degree} in {education.undergraduate.branch}
               </p>
             </div>
             <div>
               <p className="text-xs font-semibold uppercase tracking-[0.14em] text-slate-400">
-                Areas of interest
+                Current stage
               </p>
               <p className="mt-2 text-sm font-medium leading-6 text-slate-700">
-                {profile.focusAreas.join(' · ')}
+                {education.undergraduate.currentSemester} / Expected graduation{' '}
+                {education.undergraduate.expectedGraduation}
               </p>
             </div>
           </div>

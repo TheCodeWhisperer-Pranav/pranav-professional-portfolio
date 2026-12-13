@@ -3,7 +3,7 @@ import { navigationItems, profile } from '../data/portfolio.js'
 import ArrowIcon from './ArrowIcon.jsx'
 
 const desktopLinkClass =
-  'text-sm font-medium text-slate-600 transition-colors hover:text-brand focus-visible:text-brand'
+  'text-xs font-medium text-slate-600 transition-colors hover:text-brand focus-visible:text-brand 2xl:text-sm'
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false)
@@ -36,18 +36,18 @@ export default function Navbar() {
             PD
           </span>
           <span className="hidden text-sm font-semibold tracking-tight text-ink sm:block">
-            Pranav Deshpande
+            {profile.shortName}
           </span>
         </a>
 
-        <nav aria-label="Primary navigation" className="hidden items-center gap-9 md:flex">
+        <nav aria-label="Primary navigation" className="hidden items-center gap-4 xl:flex 2xl:gap-6">
           {navigationItems.map((item) => (
             <a className={desktopLinkClass} href={item.href} key={item.href}>
               {item.label}
             </a>
           ))}
           <a
-            className="inline-flex items-center gap-2 rounded-full bg-ink px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-brand focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2"
+            className="inline-flex items-center gap-2 rounded-full bg-ink px-4 py-2.5 text-xs font-medium text-white transition-colors hover:bg-brand focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 2xl:px-5 2xl:text-sm"
             href={`mailto:${profile.email}`}
           >
             Email me
@@ -59,7 +59,7 @@ export default function Navbar() {
           aria-controls="mobile-navigation"
           aria-expanded={menuOpen}
           aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
-          className="inline-flex size-11 items-center justify-center rounded-full border border-line text-ink transition-colors hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 md:hidden"
+          className="inline-flex size-11 items-center justify-center rounded-full border border-line text-ink transition-colors hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 xl:hidden"
           onClick={() => setMenuOpen((open) => !open)}
           type="button"
         >
@@ -85,7 +85,7 @@ export default function Navbar() {
 
       <nav
         aria-label="Mobile navigation"
-        className={`${menuOpen ? 'block' : 'hidden'} border-t border-line bg-white px-5 py-4 md:hidden`}
+        className={`${menuOpen ? 'block' : 'hidden'} border-t border-line bg-white px-5 py-4 xl:hidden`}
         id="mobile-navigation"
       >
         <div className="mx-auto flex max-w-7xl flex-col gap-1 sm:px-3">
