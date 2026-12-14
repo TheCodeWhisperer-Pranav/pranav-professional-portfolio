@@ -1,4 +1,4 @@
-﻿[build]
+[build]
   base = "react-app"
   command = "npm run build"
   publish = "dist"
