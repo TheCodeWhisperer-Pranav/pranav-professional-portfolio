@@ -6,10 +6,10 @@ export const profile = {
   location: 'Maharashtra, India',
   image: '/images/formal.jpeg',
   imageAlt: 'Portrait of Pranav Anand Deshpande',
-  headline: 'Computer Science Engineering student',
-  role: 'Aspiring Data Analyst and Data Science enthusiast',
+  headline: 'Computer Science Engineering Student',
+  role: 'Aspiring Data Analyst',
   introduction:
-    'Interested in turning data into useful insights while exploring software development, artificial intelligence, and connected systems.',
+    "I'm building practical skills in Python, SQL, Excel and Power BI, and applying analytical thinking through projects across data, software and IoT. I enjoy turning real-world problems into clear, structured solutions.",
 }
 
 export const navigationItems = [
@@ -22,25 +22,13 @@ export const navigationItems = [
   { label: 'Contact', href: '#contact' },
 ]
 
-export const professionalSummary = [
-  'Computer Science Engineering student with a strong interest in data analytics, data science, artificial intelligence, and software development. I have foundational knowledge of Python, SQL, Microsoft Excel, and Power BI, and familiarity with Jupyter Notebook and data analysis workflows.',
-  'I am interested in transforming raw data into useful insights through data exploration, analytical thinking, visualization, and structured problem-solving. My practical exposure also includes IoT-based projects, database management, and web development.',
-  'College hackathons and technical activities have given me experience with team coordination, idea development, project planning, and technical presentations. I am keen to keep building these skills through real-world projects, internships, and continuous learning.',
-]
-
-export const careerObjective =
-  'Build a career in data analytics, data science, artificial intelligence, and software development by applying foundational technical knowledge, analytical thinking, and problem-solving. Strengthen practical expertise in Python, SQL, Excel, and Power BI through real-world projects, internships, and continuous learning.'
+export const aboutIntroduction =
+  "I'm a Computer Science and Engineering student at Tulsiramji Gaikwad Patil College of Engineering & Technology, Nagpur, building a foundation in data analytics and software development. I'm developing practical skills in Python, SQL, Excel and Power BI, while exploring data science, web technologies and IoT through academic and team projects. I enjoy breaking down practical problems, collaborating with others and turning ideas into structured solutions. I'm particularly interested in using clear analysis and thoughtful technology to help explain a problem and support practical decisions."
 
 export const careerInterests = [
-  'Data Analyst',
-  'Junior Data Analyst',
-  'Data Science Intern',
-  'Business Intelligence Analyst',
-  'Entry-Level Power BI Developer',
-  'Python Developer',
-  'AI/ML Engineering Intern',
-  'Software Developer',
-  'Frontend Web Developer',
+  { label: 'Data Analytics & Business Intelligence', focus: 'Primary focus' },
+  { label: 'Data Science & Applied AI' },
+  { label: 'Python-based Software Development' },
 ]
 
 export const technicalInterests = [
@@ -222,6 +210,8 @@ export const education = {
 export const projects = [
   {
     name: 'IoT FarmAlert Nexus',
+    repositoryUrl: null,
+    documentationUrl: null,
     domain: 'IoT / Smart Agriculture',
     status: 'Project participation',
     description:
@@ -261,6 +251,8 @@ export const projects = [
   },
   {
     name: 'FinBridge',
+    repositoryUrl: null,
+    documentationUrl: null,
     domain: 'FinTech',
     status: 'Platform concept / planned architecture',
     description:
@@ -280,6 +272,8 @@ export const projects = [
   },
   {
     name: 'Hospital Management System (HPMS)',
+    repositoryUrl: null,
+    documentationUrl: null,
     domain: 'Healthcare technology',
     status: 'Application concept',
     description:
@@ -302,8 +296,8 @@ export const experience = [
     role: 'Assistant / Team Management Member',
     type: 'Team-based development exposure',
     responsibilities: [
-      'Assisted the development team and supported project-related management activities.',
-      'Participated in team coordination, discussions, and planning.',
+      'Supported project-related management activities and assisted with planning.',
+      'Participated in team discussions and coordination, and assisted with development-team activities.',
     ],
   },
   {
@@ -311,7 +305,8 @@ export const experience = [
     role: 'Joint Secretary',
     type: 'Leadership',
     responsibilities: [
-      'Supported student coordination, organizational activities, and council operations.',
+      'Helped coordinate students and supported council operations and organisational activities.',
+      'Collaborated with other council members on council responsibilities.',
     ],
   },
   {
@@ -320,16 +315,16 @@ export const experience = [
     type: 'Leadership',
     responsibilities: [
       'Led and coordinated the documentary and presentation team.',
-      'Prepared and structured presentation content for institutional events.',
-      'Developed documentary-related content and supported event documentation.',
+      'Prepared and structured presentation content for institutional activities.',
+      'Coordinated documentary and presentation deliverables with team members.',
     ],
   },
 ]
 
 export const hackathonActivities = [
-  'Participated in multiple college-level and technical hackathons, including team-based problem-solving activities.',
-  'Led teams in selected hackathons and contributed to brainstorming and solution development.',
-  'Worked on identifying real-world problems, planning prototypes, and preparing presentations.',
+  'Participated in multiple college-level hackathons, contributing to collaborative problem-solving.',
+  'Led teams in selected hackathons and contributed to brainstorming, real-world problem identification, and practical solution ideas.',
+  'Supported prototype planning and the preparation of technical presentations.',
 ]
 
 export const recognitions = [

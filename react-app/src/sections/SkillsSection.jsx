@@ -46,7 +46,7 @@ export default function SkillsSection() {
 
           <ul className="mt-7 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {learningAreas.map((item) => (
-              <li className="rounded-xl bg-paper p-4" key={item.area}>
+              <li className="surface-elevated rounded-xl bg-paper p-4" key={item.area}>
                 <h4 className="text-sm font-semibold text-ink">{item.area}</h4>
                 <p className="mt-1 text-sm leading-6 text-muted">
                   {item.technologies.join(' / ')}

@@ -19,7 +19,7 @@ export default function SkillGroup({ group, index }) {
       <ul className="mt-6 flex flex-wrap gap-2.5">
         {group.items.map((item) => (
           <li
-            className="inline-flex max-w-full flex-col rounded-xl border border-line/80 bg-paper px-3.5 py-2.5"
+            className="surface-elevated inline-flex max-w-full flex-col rounded-xl border border-line/80 bg-paper px-3.5 py-2.5"
             key={item.name}
           >
             <span className="text-sm font-medium text-slate-700">{item.name}</span>

@@ -38,7 +38,7 @@ export default function EducationSection() {
               </p>
               <p className="mt-1 text-sm text-slate-500">{undergraduate.location}</p>
             </div>
-            <div className="rounded-2xl bg-ink px-5 py-4 text-white">
+            <div className="theme-panel rounded-2xl bg-ink px-5 py-4 text-white">
               <p className="text-xs font-medium uppercase tracking-wide text-slate-300">
                 Expected graduation
               </p>
@@ -51,7 +51,7 @@ export default function EducationSection() {
             <h4 className="text-sm font-semibold text-ink">Semester-wise SGPA</h4>
             <ul className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
               {education.semesterPerformance.map((result) => (
-                <li className="rounded-xl bg-paper p-4" key={result.semester}>
+                <li className="surface-elevated rounded-xl bg-paper p-4" key={result.semester}>
                   <p className="text-xs font-medium text-slate-500">{result.semester}</p>
                   <p className="mt-1 text-2xl font-semibold tracking-tight text-ink">
                     {result.sgpa}

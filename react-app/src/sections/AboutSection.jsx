@@ -1,9 +1,8 @@
 import InterestCard from '../components/InterestCard.jsx'
 import SectionHeading from '../components/SectionHeading.jsx'
 import {
+  aboutIntroduction,
   careerInterests,
-  careerObjective,
-  professionalSummary,
   technicalInterests,
 } from '../data/portfolio.js'
 
@@ -18,33 +17,20 @@ export default function AboutSection() {
         <div className="animate-fade-up">
           <SectionHeading
             className="max-w-3xl"
-            description="A student profile shaped by analytical thinking, practical project work, and continuous learning."
+            description="My primary direction is data analytics and business intelligence, supported by related interests in applied AI and software development."
             eyebrow="About me"
             headingId="about-title"
-            title="Building a foundation across data, software, and connected technology."
+            title="Building my foundation in data analytics and business intelligence."
           />
         </div>
 
-        <div className="mt-10 grid gap-8 lg:grid-cols-[1.2fr_0.8fr] lg:gap-14">
-          <div className="animate-fade-up space-y-5">
-            {professionalSummary.map((paragraph) => (
-              <p className="text-base leading-7 text-muted sm:text-lg sm:leading-8" key={paragraph}>
-                {paragraph}
-              </p>
-            ))}
-          </div>
-
-          <aside className="animate-fade-up animation-delay-150 rounded-[1.75rem] border border-blue-100 bg-blue-50/70 p-6 sm:p-8">
-            <p className="text-xs font-semibold uppercase tracking-[0.15em] text-brand sm:text-sm">
-              Career objective
-            </p>
-            <p className="mt-4 text-base font-medium leading-7 text-ink sm:text-lg sm:leading-8">
-              {careerObjective}
-            </p>
-          </aside>
+        <div className="mt-8 max-w-4xl animate-fade-up">
+          <p className="text-base leading-7 text-muted sm:text-lg sm:leading-8">
+            {aboutIntroduction}
+          </p>
         </div>
 
-        <div className="mt-16 sm:mt-20">
+        <div className="mt-14 sm:mt-16">
           <div className="animate-fade-up">
             <SectionHeading
               className="max-w-2xl"
@@ -61,17 +47,22 @@ export default function AboutSection() {
           </div>
         </div>
 
-        <div className="mt-16 border-t border-line pt-10 sm:mt-20 sm:pt-12">
+        <div className="mt-14 border-t border-line pt-8 sm:mt-16 sm:pt-10">
           <p className="text-xs font-semibold uppercase tracking-[0.15em] text-brand sm:text-sm">
-            Career interests
+            Career direction
           </p>
           <ul className="mt-5 flex flex-wrap gap-2.5" aria-label="Career interests">
             {careerInterests.map((interest) => (
               <li
-                className="rounded-full border border-line bg-paper px-3.5 py-2 text-sm font-medium text-slate-700"
-                key={interest}
+                className="inline-flex min-h-11 flex-wrap items-center gap-2 rounded-full border border-line bg-paper px-3.5 py-2 text-sm font-medium text-slate-700"
+                key={interest.label}
               >
-                {interest}
+                <span>{interest.label}</span>
+                {interest.focus ? (
+                  <span className="rounded-full bg-blue-100 px-2.5 py-1 text-xs font-semibold text-brand">
+                    {interest.focus}
+                  </span>
+                ) : null}
               </li>
             ))}
           </ul>

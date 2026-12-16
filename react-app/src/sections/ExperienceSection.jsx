@@ -46,7 +46,7 @@ export default function ExperienceSection() {
           ))}
         </div>
 
-        <div className="mt-8 grid gap-6 rounded-[1.75rem] bg-ink p-6 text-white sm:p-8 lg:grid-cols-[0.7fr_1.3fr] lg:items-start lg:p-10">
+        <div className="theme-panel mt-8 grid gap-6 rounded-[1.75rem] bg-ink p-6 text-white sm:p-8 lg:grid-cols-[0.7fr_1.3fr] lg:items-start lg:p-10">
           <div>
             <p className="text-xs font-semibold uppercase tracking-[0.15em] text-blue-200 sm:text-sm">
               Hackathons and technical activities

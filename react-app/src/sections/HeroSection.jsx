@@ -5,7 +5,7 @@ export default function HeroSection() {
   return (
     <section
       aria-labelledby="hero-title"
-      className="relative isolate overflow-hidden"
+      className="relative isolate scroll-mt-24 overflow-hidden"
       id="home"
     >
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
@@ -14,7 +14,7 @@ export default function HeroSection() {
         <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-blue-200/70 to-transparent" />
       </div>
 
-      <div className="mx-auto grid min-w-0 grid-cols-1 min-h-[calc(100svh-5rem)] max-w-7xl items-center gap-14 px-5 py-14 sm:px-8 sm:py-16 lg:grid-cols-[1.12fr_0.88fr] lg:gap-16 lg:px-12 lg:py-20">
+      <div className="mx-auto grid min-w-0 grid-cols-1 min-h-[calc(100svh-5rem)] max-w-7xl items-center gap-14 px-5 pb-14 pt-40 sm:px-8 sm:py-16 lg:grid-cols-[1.12fr_0.88fr] lg:gap-16 lg:px-12 lg:py-20">
         <div className="animate-fade-up min-w-0 max-w-3xl">
           <p className="inline-flex items-center gap-2.5 rounded-full border border-blue-200/80 bg-white/75 px-4 py-2 text-xs font-semibold uppercase tracking-[0.12em] text-brand shadow-sm shadow-blue-900/5 sm:text-sm">
             <span aria-hidden="true" className="size-2 rounded-full bg-brand" />
@@ -22,7 +22,7 @@ export default function HeroSection() {
           </p>
 
           <h1
-            className="mt-7 text-[2.75rem] font-semibold leading-[1.05] tracking-[-0.055em] text-ink [overflow-wrap:anywhere] sm:mt-8 sm:text-6xl lg:text-[4.25rem]"
+            className="mt-7 text-[clamp(2rem,8vw,3rem)] font-semibold leading-[1.08] tracking-[-0.055em] text-ink sm:mt-8 sm:text-6xl lg:text-[4.25rem]"
             id="hero-title"
           >
             {profile.headline}
@@ -71,12 +71,12 @@ export default function HeroSection() {
           </div>
         </div>
 
-        <figure className="animate-fade-up animation-delay-150 relative mx-auto w-full max-w-[25rem] lg:ml-auto">
+        <figure className="animate-fade-up animation-delay-150 relative mx-auto w-full max-w-[25rem] lg:-translate-x-16 lg:ml-auto">
           <div
             aria-hidden="true"
             className="absolute -inset-4 rounded-[2.25rem] bg-gradient-to-br from-blue-300/45 via-sky-100/30 to-indigo-300/40 blur-xl"
           />
-          <div className="relative overflow-hidden rounded-[1.75rem] border border-white/80 bg-slate-200 shadow-[0_28px_80px_-34px_rgba(15,35,68,0.55)] ring-1 ring-slate-900/5">
+              <div className="relative overflow-hidden rounded-[1.75rem] border border-white/80 bg-slate-200 photo-shadow ring-1 ring-slate-900/5">
             <img
               alt={profile.imageAlt}
               className="aspect-[4/5] w-full object-cover object-center"

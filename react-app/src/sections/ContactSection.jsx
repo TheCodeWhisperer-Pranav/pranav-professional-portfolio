@@ -22,7 +22,7 @@ export default function ContactSection() {
 
         <div className="mt-10 grid gap-5 md:grid-cols-3">
           <a
-            className="group rounded-[1.5rem] border border-line bg-paper p-6 transition duration-200 hover:-translate-y-1 hover:border-blue-200 hover:shadow-[0_20px_45px_-32px_rgba(20,34,56,0.45)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 sm:p-7"
+            className="card-hover-shadow group rounded-[1.5rem] border border-line bg-paper p-6 transition duration-200 hover:-translate-y-1 hover:border-blue-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 sm:p-7"
             href={`mailto:${profile.email}`}
           >
             <span className="text-xs font-semibold uppercase tracking-[0.14em] text-brand">
@@ -35,9 +35,9 @@ export default function ContactSection() {
           </a>
 
           <a
-            className="group rounded-[1.5rem] border border-line bg-paper p-6 transition duration-200 hover:-translate-y-1 hover:border-blue-200 hover:shadow-[0_20px_45px_-32px_rgba(20,34,56,0.45)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 sm:p-7"
+            className="card-hover-shadow group rounded-[1.5rem] border border-line bg-paper p-6 transition duration-200 hover:-translate-y-1 hover:border-blue-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 sm:p-7"
             href={profile.linkedIn}
-            rel="noreferrer"
+            rel="noopener noreferrer"
             target="_blank"
           >
             <span className="text-xs font-semibold uppercase tracking-[0.14em] text-brand">
